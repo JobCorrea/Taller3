@@ -14,5 +14,8 @@ public class Main {
         System.out.println("Resta: " + Matematicas.resta(5, 7));    
         System.out.println("Multiplicacion: " + Matematicas.multiplicacion(5, 7));
         System.out.println("Division: " + Matematicas.division(10, 3));
+
+        //Clase banco -- Sin crear objeto
+        Banco.modificarSaldo(5000);
     }
 }
